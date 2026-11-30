@@ -14,7 +14,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  'Soy sauce over vanilla ice cream sounds like a hostage situation until the salt bullies the sugar into tasting like caramel and the umami moves in like it pays rent.';
+  'Soy sauce over vanilla ice cream sounds like a hostage situation until the salt bullies the sugar into caramel and the umami moves in like it pays rent.';
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
